@@ -1,0 +1,189 @@
+/* Disensa YM - Estilos CSS3 (Semana 4) */
+:root {
+    --rojo: #d71920;
+    --rojo-oscuro: #a71117;
+    --amarillo: #ffcc00;
+    --fondo: #f4f4f4;
+    --texto: #222222;
+    --borde: #1c1c1c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+}
+
+/* Encabezado */
+.encabezado-ym {
+    background: linear-gradient(135deg, var(--rojo) 0%, var(--rojo-oscuro) 100%);
+    color: #ffffff;
+    border-bottom: 5px solid var(--amarillo);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+}
+
+.logo-ym {
+    width: 145px;
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 12px;
+    border: 3px solid var(--amarillo);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Navegación Bootstrap */
+.navbar-ym {
+    background-color: var(--amarillo);
+    border-bottom: 2px solid var(--borde);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-ym .nav-link {
+    color: var(--borde);
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 8px 14px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.navbar-ym .nav-link:hover,
+.navbar-ym .nav-link:focus {
+    background-color: var(--rojo);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Secciones semánticas */
+.bloque-ym {
+    background-color: #ffffff;
+    border: 2px solid var(--borde);
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.titulo-seccion {
+    color: var(--rojo);
+    font-weight: 700;
+    border-left: 5px solid var(--amarillo);
+    padding-left: 12px;
+}
+
+.foto-local {
+    border: 3px solid var(--borde);
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+}
+
+.insignia-red {
+    max-width: 220px;
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    background-color: #fafafa;
+}
+
+/* Tarjetas de productos */
+.tarjeta-producto {
+    border: 2px solid var(--borde);
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    border-color: var(--rojo);
+    box-shadow: 0 12px 22px rgba(0, 0, 0, 0.14);
+}
+
+/* Botones */
+.btn-ym {
+    background-color: var(--rojo);
+    color: #ffffff;
+    border: 2px solid var(--borde);
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-ym:hover,
+.btn-ym:focus {
+    background-color: var(--rojo-oscuro);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(215, 25, 32, 0.3);
+}
+
+/* Formulario */
+.panel-contacto {
+    background-color: #fafafa;
+    border: 2px solid #d6d6d6;
+    border-radius: 12px;
+}
+
+.form-control:focus {
+    border-color: var(--rojo);
+    box-shadow: 0 0 0 0.2rem rgba(215, 25, 32, 0.2);
+}
+
+/* Video */
+.marco-video-ym {
+    display: inline-block;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid var(--amarillo);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+    background-color: #000000;
+}
+
+.marco-video-ym iframe {
+    display: block;
+    width: 360px;
+    height: 202px;
+    border: 0;
+}
+
+/* Aside y Footer */
+.aside-ym {
+    background-color: var(--amarillo);
+    color: var(--borde);
+    border: 2px solid var(--borde);
+    border-radius: 14px;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.1);
+}
+
+.pie-ym {
+    background-color: var(--rojo);
+    color: #ffffff;
+    border-top: 5px solid var(--amarillo);
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 576px) {
+    .encabezado-ym h1 {
+        font-size: 1.8rem;
+    }
+
+    .logo-ym {
+        width: 115px;
+    }
+
+    .marco-video-ym {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .marco-video-ym iframe {
+        width: 100%;
+        height: 180px;
+    }
+}
